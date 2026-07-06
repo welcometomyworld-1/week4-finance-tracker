@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "amount": 89000.0,
+    "category": "Watch",
+    "description": "",
+    "date": "2026-07-06",
+    "recurring": false,
+    "frequency": null
+  },
+  {
+    "id": 1,
+    "amount": 78888.0,
+    "category": "Watch",
+    "description": "",
+    "date": "2026-07-06",
+    "recurring": false,
+    "frequency": null
+  },
+  {
+    "id": 2,
+    "amount": 7222.0,
+    "category": "Shoes",
+    "description": "",
+    "date": "2026-07-06",
+    "recurring": false,
+    "frequency": null
+  }
+]
